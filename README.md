@@ -46,13 +46,13 @@ These show the main user flows and the admin interface. Add the images to a `scr
 ![Home page](screenshots/1%20homepage.jpg)
 
 ### Register a complaint
-![Complaint form](screenshots/1 Register complaint.jpg)
+![Complaint form](screenshots/1%20Register%20complaint.jpg)
 
 ### Track a complaint
-![Tracking page](screenshots/3 Track Complaint.jpg)
+![Tracking page](screenshots/3%20Track%20Complaint.jpg)
 
 ### Admin complaint records
-![Admin complaints table](screenshots/4 Complaint record.jpg)
+![Admin complaints table](screenshots/4%20Complaint%20record.jpg)
 
 ## Main Modules
 
