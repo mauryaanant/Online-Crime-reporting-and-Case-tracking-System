@@ -195,8 +195,8 @@ This is a student project, not a production-ready law-enforcement service. Befor
 
 ## Contributors
 
-- Niyamatulla Ansari
 - Anant Maurya
+- Niyamatulla Ansari
 - Simranjeet Kaur
 - Sourish Kumar Biswas
 
