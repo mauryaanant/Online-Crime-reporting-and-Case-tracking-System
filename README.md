@@ -43,7 +43,7 @@ The goal is to replace paper-based reporting and manual follow-ups with somethin
 These show the main user flows and the admin interface. Add the images to a `screenshots/` folder with the filenames below, or update the paths to match your repository.
 
 ### Home page
-![Home page](screenshots/1 homepage.jpg)
+![Home page](screenshots/1%20homepage.jpg)
 
 ### Register a complaint
 ![Complaint form](screenshots/1 Register complaint.jpg)
