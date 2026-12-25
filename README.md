@@ -199,7 +199,3 @@ This is a student project, not a production-ready law-enforcement service. Befor
 - Niyamatulla Ansari
 - Simranjeet Kaur
 - Sourish Kumar Biswas
-
-## License
-
-Add a license before making the repository public. Without one, the project isn't automatically open source and others have limited rights to reuse it.
