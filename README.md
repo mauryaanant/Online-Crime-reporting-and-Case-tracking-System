@@ -43,16 +43,24 @@ The goal is to replace paper-based reporting and manual follow-ups with somethin
 These show the main user flows and the admin interface. Add the images to a `screenshots/` folder with the filenames below, or update the paths to match your repository.
 
 ### Home page
-![Home page](screenshots/1%20homepage.jpg)
+<p align="center">
+  <img src="screenshots/1%20homepage.jpg" alt="Home page" width="800">
+</p>
 
 ### Register a complaint
-![Complaint form](screenshots/1%20Register%20complaint.jpg)
+<p align="center">
+  <img src="screenshots/1%20Register%20complaint.jpg" alt="Complaint form" width="500">
+</p>
 
 ### Track a complaint
-![Tracking page](screenshots/3%20Track%20Complaint.jpg)
+<p align="center">
+  <img src="screenshots/3%20Track%20Complaint.jpg" alt="Tracking page" width="800">
+</p>
 
 ### Admin complaint records
-![Admin complaints table](screenshots/4%20Complaint%20record.jpg)
+<p align="center">
+  <img src="screenshots/4%20Complaint%20record.jpg" alt="Admin complaints table" width="800">
+</p>
 
 ## Main Modules
 
