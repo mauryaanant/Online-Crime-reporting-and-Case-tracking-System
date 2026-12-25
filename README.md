@@ -1,4 +1,4 @@
-# Online Crime Reporting & Case Tracking System
+# CrimeTrack | Online Crime Reporting & Case Management System
 
 A web app where citizens can file crime complaints, upload supporting evidence and track progress online. Administrators get their own interface to review cases, update status and priority, and keep an eye on complaint records.
 
